@@ -1,12 +1,12 @@
-Bellabeat Fitbit Data Analysis
+# Bellabeat Fitbit Data Analysis
 
-Project Overview
+## Project Overview
 
 This project is part of the Google Data Analytics Professional Certificate Capstone Case Study.
 
 The objective is to analyse smart-device usage patterns using Fitbit fitness tracker data and identify insights that could help Bellabeat improve its marketing strategy and customer engagement.
 
-Business Questions
+## Business Questions
 
 What are some trends in smart-device usage?
 
@@ -14,7 +14,7 @@ How could these trends apply to Bellabeat customers?
 
 How could these trends help influence Bellabeat's marketing strategy?
 
-Tools & Technologies
+## Tools & Technologies
 
 SQL: Google BigQuery
 
@@ -24,7 +24,7 @@ Spreadsheet: Microsoft Excel
 
 Documentation: Microsoft Word and PowerPoint
 
-Dataset
+## Dataset
 
 Source: Fitbit Fitness Tracker Dataset (Mobius), Kaggle.
 
@@ -38,7 +38,7 @@ The analysis focuses on daily activity and sleep records.
 | Daily Sleep | 410 | 24 |
 | Matched Activity & Sleep | 410 | 24 |
 
-Key Findings
+## Key Findings
 
 Average daily steps were approximately 7,638.
 
@@ -54,7 +54,7 @@ Daily steps showed a weak negative correlation with sleep duration (r = -0.1903)
 
 Note: Correlation does not imply causation.
 
-Recommendations
+## Recommendations
 
 Encourage consistent daily movement through achievable activity goals.
 
@@ -66,13 +66,13 @@ Personalise reminders and engagement based on user patterns.
 
 Validate findings using Bellabeat's own customer data.
 
-Tableau Dashboards
+## Tableau Dashboards
 
 Explore the interactive dashboards:
 
 View Bellabeat Tableau Dashboards
 
-Project Limitations
+## Project Limitations
 
 The dataset contains historical data from 2016.
 
@@ -84,7 +84,7 @@ Tracker-derived measurements may be incomplete or inconsistent.
 
 Correlation findings cannot establish causal relationships.
 
-Conclusion
+## Conclusion
 
 The analysis identified differences in activity and sleep patterns among Fitbit users. These findings provide potential opportunities for Bellabeat to promote awareness, encourage healthier routines and improve customer engagement.
 
