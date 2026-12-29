@@ -32,29 +32,11 @@ Observation period: 12 April – 12 May 2016.
 
 The analysis focuses on daily activity and sleep records.
 
-Dataset
-
-Records
-
-Unique Users
-
-Daily Activity
-
-940
-
-33
-
-Daily Sleep
-
-410
-
-24
-
-Matched Activity & Sleep
-
-410
-
-24
+| Dataset | Records | Unique Users |
+|---|---:|---:|
+| Daily Activity | 940 | 33 |
+| Daily Sleep | 410 | 24 |
+| Matched Activity & Sleep | 410 | 24 |
 
 Key Findings
 
