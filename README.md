@@ -89,3 +89,12 @@ Correlation findings cannot establish causal relationships.
 The analysis identified differences in activity and sleep patterns among Fitbit users. These findings provide potential opportunities for Bellabeat to promote awareness, encourage healthier routines and improve customer engagement.
 
 Further validation using Bellabeat's own customer data would be necessary before applying these findings to business decisions.
+
+## Tableau Dashboards
+The following dashboards explore daily activity patterns, sleep behaviour, and relationships between physical activity and sleep.
+
+### Dashboard 1
+![Sleep Insights](02_Tableau_Dashboards/Sleep%20Insights.png)
+
+### Dashboard 2
+![Activity & Sleep Relationships](02_Tableau_Dashboards/Activity%20%26%20Sleep%20Relationships.png)
